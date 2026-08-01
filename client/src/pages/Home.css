@@ -1,0 +1,130 @@
+/* body { border: 20px solid red !important; } */
+
+.hero {
+  background: linear-gradient(135deg, var(--amber) 0%, var(--yellow) 50%, var(--orange) 100%);
+  padding: 60px 0;
+}
+
+.hero-inner {
+  text-align: center;
+  max-width: 640px;
+}
+
+.hero h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(28px, 5vw, 42px);
+  font-weight: 800;
+  color: var(--ink);
+  margin-bottom: 12px;
+  line-height: 1.2;
+}
+
+.hero p {
+  color: rgba(26, 26, 26, 0.75);
+  font-size: 16px;
+  margin-bottom: 28px;
+}
+
+.hero-search {
+  display: flex;
+  gap: 10px;
+  max-width: 460px;
+  margin: 0 auto;
+}
+
+.hero-search input {
+  flex: 1;
+  padding: 14px 18px;
+  border-radius: 10px;
+  border: none;
+  font-size: 15px;
+}
+
+.hero-search input:focus {
+  outline: 3px solid rgba(255, 255, 255, 0.5);
+}
+
+/* .catalog {
+  padding: 100px 20px 60px;
+} */
+
+.catalog {
+  padding-top: 50px !important;
+  /* background: cyan !important; */
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.filter-chip {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink-soft);
+  background: white;
+  transition: all 0.15s ease;
+}
+
+.filter-chip:hover {
+  border-color: var(--orange);
+}
+
+.filter-chip.active {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: white;
+}
+
+.sort-select {
+  margin-left: auto;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1.5px solid var(--border);
+  font-size: 14px;
+  background: white;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.skeleton-card {
+  aspect-ratio: 3/4;
+  background: linear-gradient(90deg, var(--border) 25%, #f7f0dd 50%, var(--border) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.3s infinite;
+  border-radius: var(--radius);
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 44px 0;
+  }
+
+  .hero-search {
+    flex-direction: column;
+  }
+
+  .sort-select {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+}

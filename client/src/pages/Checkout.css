@@ -1,0 +1,105 @@
+.checkout-page {
+  padding: 40px 20px 60px;
+}
+
+.checkout-page h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 26px;
+  margin-bottom: 24px;
+}
+
+.checkout-grid {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 32px;
+  align-items: start;
+}
+
+.checkout-form {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+
+.cart-summary {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px;
+  position: sticky;
+  top: 84px;
+}
+
+.cart-summary h3 {
+  font-size: 17px;
+  margin-bottom: 16px;
+}
+
+.cart-summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: var(--ink-soft);
+  margin-bottom: 10px;
+  gap: 12px;
+}
+
+.cart-summary-total {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+  font-weight: 700;
+  border-top: 1px solid var(--border);
+  padding-top: 14px;
+  margin-top: 14px;
+}
+
+.checkout-success {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.checkout-success-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--success);
+  color: white;
+  font-size: 30px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 20px;
+}
+
+.checkout-success h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.checkout-success p {
+  color: var(--muted);
+  max-width: 420px;
+  margin: 0 auto 24px;
+}
+
+.checkout-success-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+@media (max-width: 780px) {
+  .checkout-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-summary {
+    position: static;
+  }
+
+  .checkout-success-actions {
+    flex-direction: column;
+  }
+}
